@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>비밀연구소 K-Pop 댄스 스튜디오</title>
+    <!-- MediaPipe CDNs -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 배경 웹캠 -->
+        <video id="webcam" autoplay playsinline></video>
+        <!-- 오버레이 및 렌더링 캔버스 -->
+        <canvas id="output_canvas"></canvas>
+        
+        <!-- UI 레이어 -->
+        <div id="ui_layer">
+            <div id="progress_container" style="display: none;">
+                <div class="progress_label">키네틱 에너지 충전량</div>
+                <div class="progress_bar_wrapper">
+                    <div id="progress_fill"></div>
+                </div>
+            </div>
+            
+            <div id="center_message">이곳에 서주세요</div>
+            <div id="timer_display" style="display: none;">30</div>
+        </div>
+        
+        <!-- 팝업 이펙트 컨테이너 -->
+        <div id="effect_container"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
